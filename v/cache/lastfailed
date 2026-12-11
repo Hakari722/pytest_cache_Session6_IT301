@@ -1,0 +1,6 @@
+{
+  "test_lich_truc.py::test_moi_ngay_mot_list_rieng": true,
+  "test_lich_truc.py::test_dem_ca": true,
+  "test_lich_truc.py::test_xoa_hai_nguoi_lien_nhau": true,
+  "test_lich_truc.py::test_xoa_tai_cho_va_trung_ten": true
+}
